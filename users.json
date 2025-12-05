@@ -1,0 +1,40 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "username": "admin",
+            "password": "pbkdf2:sha256:600000$example$example",
+            "nickname": "管理员",
+            "created_at": "2024-01-01T00:00:00"
+        },
+        {
+            "id": 2,
+            "username": "YXH",
+            "password": "scrypt:32768:8:1$6VUqPZFASYMaiJIa$5eb222c43da741491956917b773d59c50769a5731ac2b8f9b5ad656463774f9799df07347016e83d719a50e148092a61181cdbb1f7e819df6041f2009d5a1bbb",
+            "nickname": "YXH",
+            "created_at": "2025-12-04T18:13:28.563782"
+        },
+        {
+            "id": 3,
+            "username": "YXH4",
+            "password": "scrypt:32768:8:1$zj38w6WQXSsmixDI$32f75ab08860dfc981eb8c6f9eb8a369f21d48dada1bf0ff1794b9ab0b2abd4229e2003de86c59e2b1ccfceff8b5d4b5a571caed6a201572fa0979c8c6fc9694",
+            "nickname": "YXH4",
+            "created_at": "2025-12-04T22:03:08.846391"
+        },
+        {
+            "id": 4,
+            "username": "YXH1",
+            "password": "scrypt:32768:8:1$8ZdP4BF3OcrohNCx$5b1df63a16483e6350fc1e68d39827ff4963d7056d29ebf7b1fb62951b621ac6f951ea602ca1e6c9c885fa2b13226ab014bc70d059a12eab3d9472b56b4f2adb",
+            "nickname": "YXH1",
+            "created_at": "2025-12-04T23:04:10.774839"
+        },
+        {
+            "id": 5,
+            "username": "YXH2",
+            "password": "scrypt:32768:8:1$3CxOar9BBa9bkJKs$07ee049217eee7d3fcc3376cc04123dc41489d0ee4198b89835e6865b2964a26b2b1e118065a70cd07889e78c95a52ae9e1f14dd28022033bb903467dfc08d64",
+            "nickname": "YXH2",
+            "created_at": "2025-12-04T23:04:43.882336"
+        }
+    ],
+    "next_id": 6
+}

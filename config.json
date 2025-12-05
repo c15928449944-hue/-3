@@ -1,0 +1,24 @@
+{
+    "servers": [
+        {
+            "name": "默认服务器",
+            "url": "http://localhost:5000"
+        },
+        {
+            "name": "局域网服务器1",
+            "url": "http://10.11.83.121:5004"
+        }
+    ],
+    "weather": {
+        "api_key": "",
+        "base_url": "https://geocoding-api.open-meteo.com/v1/search",
+        "weather_url": "https://api.open-meteo.com/v1/forecast",
+        "units": "metric",
+        "lang": "zh_cn",
+        "amap_key": "b4468d32b50e6847e4d13336f031f987"
+    },
+    "music": {
+        "search_url": "https://api.uomg.com/api/search.qq",
+        "play_url": "https://api.uomg.com/api/qq.realurl"
+    }
+}
